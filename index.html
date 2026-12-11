@@ -66,13 +66,13 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <div class="card"><h2>🌊 Quem está no mar (últimas 2h)</h2><div id="lista"></div></div>
 
 <div class="card"><h2>⏰ Como escolher a melhor janela hoje</h2>
-<p style="font-size:13.5px;line-height:1.6">1️⃣ <b>Período manda:</b> swell com ≥ 10s traz ondas organizadas e com força.<br>2️⃣ <b>Vento terral de manhã</b> (offshore) deixa a onda limpa; a brisa maral da tarde desmancha.<br>3️⃣ <b>Maré:</b> cada pico tem sua maré ideal — veja os horários no <a href="https://pam.marinha.mil.br/tabuamares/tabuamares.html">Tábua de Marés — Marinha</a>.<br>4️⃣ <b>Direção do swell vs. exposição da praia:</b> quanto mais alinhado, mais o pico acende — confira na <a href="https://acarolmourad-commits.github.io/asf-matematica/">ASF Matemática</a>.</p></div>
+<p style="font-size:13.5px;line-height:1.6">1️⃣ <b>Período manda:</b> swell com ≥ 10s traz ondas organizadas e com força.<br>2️⃣ <b>Vento terral de manhã</b> (offshore) deixa a onda limpa; a brisa maral da tarde desmancha.<br>3️⃣ <b>Maré:</b> cada pico tem sua maré ideal — veja os horários no <a href="https://pam.marinha.mil.br/tabuamares/tabuamares.html">Tábua de Marés — Marinha</a>.<br>4️⃣ <b>Direção do swell vs. exposição da praia:</b> quanto mais alinhado, mais o pico acende — confira na <a href="https://matematica.asf.surf/">ASF Matemática</a>.</p></div>
 
-<div class="card"><p>Antes de entrar, confira a <a href='https://acarolmourad-commits.github.io/asf-previsao/'>ASF Previsão</a>. Emergência? <a href='https://acarolmourad-commits.github.io/asf-sos/'>ASF SOS</a>.</p></div>
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>.</p></div>
+<div class="card"><p>Antes de entrar, confira a <a href='https://previsao.asf.surf/'>ASF Previsão</a>. Emergência? <a href='https://sos.asf.surf/'>ASF SOS</a>.</p></div>
+<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://ranking.asf.surf/">ASF Ranking</a>.</p></div>
 </main>
 <div class="xp">⭐ XP: <span id="xp">0</span></div>
-<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://acarolmourad-commits.github.io/">hub</a></footer>
+<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://asf.surf/">hub</a></footer>
 <script>
 const SPOTS=[
 {n:"Praia Grande",lat:-24.00,lon:-46.41,face:170},
@@ -128,7 +128,7 @@ function render(){const l=lista();const agg={};l.forEach(x=>{agg[x.p]=agg[x.p]||
 window.checkin=()=>{const l=lista();l.unshift({p:SPOTS[selC.value].n,n:document.getElementById('nivel').value,s:document.getElementById('sessao').value,t:Date.now()});localStorage.setItem('asf_ponto',JSON.stringify(l));render();addXP(10);};
 render();
 </script>
-<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
+<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://asf.surf/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://asf.surf/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://asf.surf/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
 </body>
 </html>
